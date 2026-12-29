@@ -1,4 +1,3 @@
-
 import {
   Code2,
   Palette,
@@ -36,6 +35,7 @@ export const projects = [
     status: "LIVE",
     button: "View Project",
   },
+
   {
     number: "02",
     name: "Pay-Per-Use AI",
@@ -57,6 +57,7 @@ export const projects = [
     status: "LIVE",
     button: "View Project",
   },
+
   {
     number: "03",
     name: "MiniLend",
@@ -77,6 +78,7 @@ export const projects = [
     status: "TESTNET",
     button: "View Project",
   },
+
   {
     number: "04",
     name: "CertiCraft",
@@ -95,6 +97,7 @@ export const projects = [
     status: "LIVE",
     button: "View Project",
   },
+
   {
     number: "05",
     name: "XOGrid",
@@ -115,6 +118,7 @@ export const projects = [
     status: "LIVE",
     button: "View Project",
   },
+
   {
     number: "06",
     name: "Open-source contributions",
@@ -127,6 +131,70 @@ export const projects = [
     visual: "code",
     status: "ONGOING",
     button: "View Contributions",
+  },
+
+  // ==========================
+  // NEW PROJECTS
+  // ==========================
+
+  {
+    number: "07",
+    name: "Circle Funding",
+    category: "FINTECH · COMMUNITY · CROWDFUNDING",
+    description:
+      "A community-powered funding platform that enables users to create funding circles, invite community members, contribute towards shared goals, and track funding progress through an interactive dashboard.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite",
+      "Framer Motion",
+    ],
+    href: "https://github.com/Johnpii1/circlefund",
+    action: "Explore source code",
+    visual: "circlefund",
+    status: "IN DEVELOPMENT",
+    button: "View Project",
+  },
+
+  {
+    number: "08",
+    name: "AgentPit",
+    category: "AI · STELLAR · AGENT PAYMENTS",
+    description:
+      "An AI agent payment evaluation arena built on Stellar that tests autonomous agents against spending policies, authorized budgets, and financial rules before real funds are placed at risk.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Stellar",
+      "AI Agents",
+      "Web3",
+    ],
+    href: "https://agent-pit-72qh.vercel.app/",
+    action: "Explore live project",
+    visual: "agentpit",
+    status: "LIVE",
+    button: "View Project",
+  },
+
+  {
+    number: "09",
+    name: "Bulwark",
+    category: "STELLAR · FINTECH · WEB3",
+    description:
+      "A Stellar-powered financial application featuring a readiness dashboard and scanner, designed to present financial readiness information through a precise, intuitive, and responsive interface.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Stellar",
+      "Web3",
+      "Frontend Development",
+    ],
+    href: "https://github.com/Johnpii1/bulwark",
+    action: "Explore source code",
+    visual: "bulwark",
+    status: "IN DEVELOPMENT",
+    button: "View Project",
   },
 ];
 
